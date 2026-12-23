@@ -1,0 +1,10 @@
+:root{color-scheme:light dark;--g:light-dark(#1f4a2c,#8fcf9c);--s:light-dark(#5a6b60,#a5b6aa);--l:light-dark(#dbe5d8,#26382b);--bg:light-dark(#fff,#0e1711);--ink:light-dark(#14231a,#e6efe7)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+nav{display:flex;gap:18px;align-items:center;padding:12px max(5vw,16px);border-bottom:1px solid var(--l)}nav a{color:var(--s);text-decoration:none}
+.logo{font-weight:800;color:var(--g)!important;margin-right:auto}main{max-width:960px;margin:0 auto;padding:24px max(5vw,16px) 48px}
+h1{color:var(--g);margin:.2em 0 0;font-size:clamp(28px,4vw,40px);line-height:1.2}.en{color:var(--s);margin:0 0 20px}h2{margin-top:36px}h3{font-size:17px;margin:18px 0 4px}
+.crumb{color:var(--s);font-size:14px}.crumb a{color:inherit}.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px;align-items:start}
+@media(max-width:720px){.two{grid-template-columns:1fr}}img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--l)}
+table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid var(--l);padding:8px 6px;text-align:left;vertical-align:top}th{width:7.5em;color:var(--s);font-weight:600}
+.btn{display:inline-block;margin-top:16px;background:var(--g);color:var(--bg);padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:700}
+.note{color:var(--s);font-size:14px;margin-top:28px}.rel small{color:var(--s)}footer{border-top:1px solid var(--l);padding:20px max(5vw,16px);color:var(--s);font-size:14px}footer a{color:inherit}

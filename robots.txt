@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yoilku79-spec.github.io/bainbain/sitemap.xml

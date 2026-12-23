@@ -1,0 +1,52 @@
+# 바인바인 (BAINBAIN)
+
+> 화장품 DIY 원료 소분샵. 원료 47종을 10g부터 판매, COA·SDS 요청 시 제공. 구매: https://smartstore.naver.com/bainbain
+
+## 원료
+- [폴리글리세릴-10라우레이트 (Polyglyceryl-10 Laurate)](https://yoilku79-spec.github.io/bainbain/ingredients/polyglyceryl-10-laurate.html): 가용화제, 유화제 (PEG-Free), HLB 15.2, 권장 0.1~10% (가용화가 필요한 원료 양의 10~20배, 5,000원부터
+- [페닐트라이메티콘 (Phenyl Trimethicone)](https://yoilku79-spec.github.io/bainbain/ingredients/phenyl-trimethicone.html): 소포제(기포방지), 모발 컨디셔닝, 피막 형성, 권장 0.5~2%, 2,800원부터
+- [폴리글리세릴-4카프레이트 (Polyglyceryl-4 Caprate)](https://yoilku79-spec.github.io/bainbain/ingredients/polyglyceryl-4-caprate.html): 가용화제, 유화제 (PEG-Free), HLB 14, 권장 0.1~10% (가용화가 필요한 원료 양의 10~20배, 2,500원부터
+- [소듐폴리아크릴레이트 (Sodium Polyacrylate)](https://yoilku79-spec.github.io/bainbain/ingredients/sodium-polyacrylate.html): 점증제 (실처럼 늘어나는 질감, 끈적임 적은 마무리감), 권장 0.01~0.5%, 2,200원부터
+- [식물성 스쿠알란 (Squalane)](https://yoilku79-spec.github.io/bainbain/ingredients/squalane.html): 피부 컨디셔닝 오일, 권장 1~5%, 2,800원부터
+- [폴리솔베이트20 (Polysorbate 20)](https://yoilku79-spec.github.io/bainbain/ingredients/polysorbate-20.html): O/W 유화제, 가용화제, HLB 16.7, 권장 0.5~3%, 2,000원부터
+- [글리세릴글루코사이드 (Glyceryl Glucoside, Water, Glycerin, Glucose)](https://yoilku79-spec.github.io/bainbain/ingredients/glyceryl-glucoside.html): 보습, 권장 1~50%, 1,600원부터
+- [하이드록시에틸셀룰로오스 (Hydroxyethylcellulose)](https://yoilku79-spec.github.io/bainbain/ingredients/hydroxyethylcellulose.html): 점증제, 피막 형성, 유화 안정 (셀룰로오스 유도체), 권장 0.2~2%, 1,200원부터
+- [1,2-헥산다이올 (1,2-Hexanediol)](https://yoilku79-spec.github.io/bainbain/ingredients/1-2-hexanediol.html): 보습, 보존 보조, 권장 2~2.5%, 1,800원부터
+- [글라이콜릭애씨드 70% (Glycolic Acid, Water)](https://yoilku79-spec.github.io/bainbain/ingredients/glycolic-acid-70.html): pH 조절, AHA 원료, 권장 0.1~15% (0.5% 이상 사용 시 알파-하이드록시, 2,300원부터
+- [세라마이드 리포좀 (Water, 1,2-Hexanediol, Glycerin, Ceramide NP, Capr)](https://yoilku79-spec.github.io/bainbain/ingredients/ceramide-np-liposome.html): 보습, 권장 1~10%, 3,000원부터
+- [토코페릴아세테이트 (Tocopheryl Acetate)](https://yoilku79-spec.github.io/bainbain/ingredients/tocopheryl-acetate.html): 피부 컨디셔닝, 제형 산화 방지 보조, 권장 0.5~2%, 3,000원부터
+- [D-판테놀 (Panthenol)](https://yoilku79-spec.github.io/bainbain/ingredients/d-panthenol.html): 보습, 피부컨디셔닝제, 권장 1~5%, 2,100원부터
+- [나이아신아마이드 (Niacinamide)](https://yoilku79-spec.github.io/bainbain/ingredients/niacinamide.html): 미백 기능성 고시 원료, 피부컨디셔닝제, 권장 2~5%, 1,400원부터
+- [쿠퍼펩타이드 (Copper Tripeptide-1)](https://yoilku79-spec.github.io/bainbain/ingredients/copper-tripeptide-1.html): 피부컨디셔닝제, 펩타이드 원료, 권장 0.01~0.1% (수상에 완전히 녹여 사용, 제형에 , 20,000원부터
+- [아데노신 (Adenosine)](https://yoilku79-spec.github.io/bainbain/ingredients/adenosine.html): 기능성 화장품 고시 원료(주름 개선 고시 성분), 권장 0.04% (기능성 고시 함량), 5,100원부터
+- [세피노브 실온유화 점증제 (Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taur)](https://yoilku79-spec.github.io/bainbain/ingredients/hydroxyethyl-acrylate-sodium-acryloyldimethyl-taurate-copolymer.html): 점증제, 유화안정제 (실온 공정 가능), 권장 0.5~2%, 9,700원부터
+- [1,3-프로판다이올 (Propanediol)](https://yoilku79-spec.github.io/bainbain/ingredients/propanediol.html): 보습제, 용제, 권장 1~10%, 1,600원부터
+- [잔탄검 (Xanthan Gum)](https://yoilku79-spec.github.io/bainbain/ingredients/xanthan-gum.html): 점증제, 제형 안정제, 권장 0.1~1%, 1,700원부터
+- [올리브 유래 유화제 (Cetearyl Olivate, Sorbitan Olivate)](https://yoilku79-spec.github.io/bainbain/ingredients/cetearyl-olivate-sorbitan-olivate.html): 유화제 (PEG-Free, O/W), 권장 2~5%, 3,100원부터
+- [폴리아크릴레이트크로스폴리머-6 (Polyacrylate Crosspolymer-6)](https://yoilku79-spec.github.io/bainbain/ingredients/polyacrylate-crosspolymer-6.html): 점증제, 제형 안정제 (중화 불필요), 권장 0.5~2%, 4,000원부터
+- [베타인 (Betaine)](https://yoilku79-spec.github.io/bainbain/ingredients/betaine.html): 보습제, 피부컨디셔닝제, 권장 1~5%, 1,100원부터
+- [EDTA 2Na (Disodium EDTA)](https://yoilku79-spec.github.io/bainbain/ingredients/disodium-edta.html): 킬레이트제 (금속이온 봉쇄), 권장 0.05~0.1%, 1,800원부터
+- [L-알지닌 (Arginine)](https://yoilku79-spec.github.io/bainbain/ingredients/arginine.html): pH 조절제, 중화제, 피부컨디셔닝제, 권장 0.1~1% (pH 조절용은 소량씩), 1,700원부터
+- [알란토인 (Allantoin)](https://yoilku79-spec.github.io/bainbain/ingredients/allantoin.html): 피부컨디셔닝제, 권장 0.1~0.5%, 1,900원부터
+- [소듐시트레이트 (Sodium Citrate)](https://yoilku79-spec.github.io/bainbain/ingredients/sodium-citrate.html): pH 조절제, 완충제, 권장 0.1~0.5%, 1,200원부터
+- [알긴산나트륨 (Sodium Alginate)](https://yoilku79-spec.github.io/bainbain/ingredients/sodium-alginate.html): 점증제, 필름형성제, 권장 0.5~2% (모델링팩은 제형에 따라), 1,700원부터
+- [락틱애씨드 (Lactic Acid)](https://yoilku79-spec.github.io/bainbain/ingredients/lactic-acid.html): pH 조절제, AHA 원료, 권장 0.1~5% (pH 확인 필수), 2,000원부터
+- [글리세릴아크릴레이트/아크릴릭애씨드코폴리머 (Glyceryl Acrylate/Acrylic Acid Copolymer, Propylen)](https://yoilku79-spec.github.io/bainbain/ingredients/glyceryl-acrylate-acrylic-acid-copolymer.html): 보습제, 점증제 (젤 타입), 권장 1~10%, 1,600원부터
+- [하이드록시에틸우레아 (Hydroxyethyl Urea)](https://yoilku79-spec.github.io/bainbain/ingredients/hydroxyethyl-urea.html): 보습제, 권장 1~10%, 1,500원부터
+- [시트릭애씨드 (Citric Acid)](https://yoilku79-spec.github.io/bainbain/ingredients/citric-acid.html): pH 조절제, 권장 0.01~0.5% (pH 확인 필수), 1,200원부터
+- [트레할로스 (Trehalose)](https://yoilku79-spec.github.io/bainbain/ingredients/trehalose.html): 보습제, 권장 1~5%, 1,200원부터
+- [DES원료 (Diethoxyethyl Succinate)](https://yoilku79-spec.github.io/bainbain/ingredients/diethoxyethyl-succinate.html): 피부컨디셔닝제, 용제, 권장 1~5%, 2,700원부터
+- [에리스리톨 (Erythritol)](https://yoilku79-spec.github.io/bainbain/ingredients/erythritol.html): 보습제, 권장 1~5%, 1,800원부터
+- [살리실릭애씨드 (Salicylic Acid)](https://yoilku79-spec.github.io/bainbain/ingredients/salicylic-acid.html): BHA 원료, 피부컨디셔닝제, 권장 0.5% 이하 (화장품 사용한도 확인 필수), 1,600원부터
+- [폴리솔베이트80 (Polysorbate 80)](https://yoilku79-spec.github.io/bainbain/ingredients/polysorbate-80.html): 가용화제, 유화제, 권장 1~5% (가용화할 오일·향료 양에 따라 조절), 2,000원부터
+- [소듐하이알루로네이트 1% (Water, Sodium Hyaluronate)](https://yoilku79-spec.github.io/bainbain/ingredients/sodium-hyaluronate-1-solution.html): 보습제, 권장 5~50% (1% 용액 기준), 1,400원부터
+- [센텔라아시아티카정량추출물(TECA) (Madecassic Acid, Asiaticoside, Asiatic Acid)](https://yoilku79-spec.github.io/bainbain/ingredients/centella-asiatica.html): 피부컨디셔닝제, 권장 0.1~0.5%, 2,400원부터
+- [카프릴릭/카프릭트라이글리세라이드 (Caprylic/Capric Triglyceride)](https://yoilku79-spec.github.io/bainbain/ingredients/caprylic-capric-triglyceride.html): 피부컨디셔닝제, 에몰리언트, 권장 1~20%, 1,400원부터
+- [수용성 호호바 에스터 (PEG-150 Jojoba Esters 계열 (원료사 규격 기준))](https://yoilku79-spec.github.io/bainbain/ingredients/jojoba-esters.html): 피부컨디셔닝제, 권장 1~5%, 2,500원부터
+- [부틸렌글라이콜 (Butylene Glycol)](https://yoilku79-spec.github.io/bainbain/ingredients/butylene-glycol.html): 보습제, 용제, 권장 1~10%, 1,400원부터
+- [부틸렌글라이콜다이카프릴레이트/다이카프레이트 (Butylene Glycol Dicaprylate/Dicaprate)](https://yoilku79-spec.github.io/bainbain/ingredients/butylene-glycol-dicaprylate-dicaprate.html): 피부컨디셔닝제, 에몰리언트, 권장 1~15%, 1,600원부터
+- [세틸에틸헥사노에이트 (Cetyl Ethylhexanoate)](https://yoilku79-spec.github.io/bainbain/ingredients/cetyl-ethylhexanoate.html): 피부컨디셔닝제, 에몰리언트, 권장 1~20%, 1,800원부터
+- [아세틸헥사펩타이드-8 (Water, Acetyl Hexapeptide-8 (원료사 규격 기준))](https://yoilku79-spec.github.io/bainbain/ingredients/acetyl-hexapeptide-8.html): 피부컨디셔닝제, 펩타이드 원료, 권장 1~10% (원료 농도에 따라), 5,100원부터
+- [아스코빌글루코사이드 (Ascorbyl Glucoside)](https://yoilku79-spec.github.io/bainbain/ingredients/ascorbyl-glucoside.html): 비타민C 유도체, 피부컨디셔닝제, 권장 0.5~2%, 7,900원부터
+- [세테아릴알코올 (Cetearyl Alcohol)](https://yoilku79-spec.github.io/bainbain/ingredients/cetearyl-alcohol.html): 유화안정제, 점증제, 권장 1~5%, 3,000원부터
+- [시어버터 (정제) (Butyrospermum Parkii (Shea) Butter)](https://yoilku79-spec.github.io/bainbain/ingredients/shea-butter.html): 피부컨디셔닝제, 에몰리언트, 권장 1~20% (밤·립밤은 그 이상도 가능), 3,900원부터
